@@ -3,6 +3,8 @@ name: Build and Push OpenShift Image
 on:
   push:
     branches: [dev]
+    tags:
+      - 'v*'
     paths:
       - Containerfile
       - .github/workflows/build-openshift-image.yml
